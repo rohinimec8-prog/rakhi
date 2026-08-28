@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Brother ❤️</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #fff1f5, #fff8e8);
+    color: #563740;
+    overflow: hidden;
+}
+
+.screen {
+    display: none;
+    width: 100%;
+    height: 100vh;
+    padding: 25px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    animation: show 0.8s ease;
+}
+
+.screen.active {
+    display: flex;
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+h1 {
+    color: #a34360;
+    font-size: 42px;
+    margin: 15px;
+}
+
+h2 {
+    color: #a34360;
+    margin: 15px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.small {
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    border: none;
+    padding: 14px 28px;
+    margin-top: 25px;
+    border-radius: 30px;
+    background: #a34360;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 8px 25px #d8aeb9;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   PAGE 1 - GIFT BOX
+========================= */
+
+#screen1 {
+    background: radial-gradient(
+        circle,
+        #fff8df,
+        #ffeef4
+    );
+}
+
+.box-area {
+    position: relative;
+    width: 220px;
+    height: 190px;
+    margin: 35px;
+}
+
+.box {
+    position: absolute;
+    bottom: 0;
+    width: 220px;
+    height: 130px;
+    background: #cf4d6d;
+    border-radius: 8px;
+
+    box-shadow:
+        0 20px 40px #d4aab5;
+}
+
+.box::before {
+    content: "";
+    position: absolute;
+    left: 92px;
+    width: 36px;
+    height: 130px;
+    background: #f2c653;
+}
+
+.lid {
+    position: absolute;
+    top: 25px;
+    left: -10px;
+
+    width: 240px;
+    height: 40px;
+
+    background: #bd3f5d;
+    border-radius: 8px;
+
+    z-index: 5;
+    transition: 1.2s;
+}
+
+.lid::before {
+    content: "";
+    position: absolute;
+    left: 102px;
+    width: 36px;
+    height: 40px;
+    background: #f2c653;
+}
+
+.open .lid {
+    transform:
+        translateY(-120px)
+        rotate(-10deg);
+}
+
+.glow {
+    position: absolute;
+    bottom: 80px;
+    left: 50%;
+
+    width: 30px;
+    height: 30px;
+
+    transform: translateX(-50%);
+
+    background: #ffe88c;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 30px #ffd85c,
+        0 0 70px #fff0a6;
+
+    opacity: 0;
+    transition: 1s;
+}
+
+.open .glow {
+    opacity: 1;
+}
+
+
+/* =========================
+   PAGE 2
+========================= */
+
+.reveal-heart {
+    font-size: 80px;
+    animation: heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat {
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+
+/* =========================
+   PAGE 3 - REAL RAKHI
+========================= */
+
+.real-rakhi {
+
+    width: 330px;
+    max-width: 85vw;
+
+    padding: 15px;
+    margin: 25px;
+
+    background: white;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 15px 40px rgba(150,90,100,0.3);
+
+    animation:
+        rakhiAppear 1s ease;
+
+}
+
+.real-rakhi img {
+
+    width: 100%;
+
+    height: 280px;
+
+    object-fit: contain;
+
+    display: block;
+
+    border-radius: 15px;
+
+}
+
+@keyframes rakhiAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(0.5)
+            rotate(-15deg);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1)
+            rotate(0deg);
+
+    }
+
+}
+
+
+/* =========================
+   PAGE 4 - REAL TIED RAKHI
+========================= */
+
+.tied-rakhi-photo {
+
+    width: 330px;
+    max-width: 85vw;
+
+    padding: 12px;
+
+    margin: 20px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 40px rgba(150,90,100,0.3);
+
+    animation:
+        tiedAppear 1s ease;
+
+}
+
+.tied-rakhi-photo img {
+
+    width: 100%;
+
+    height: 300px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 14px;
+
+}
+
+@keyframes tiedAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.7);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+/* =========================
+   PAGE 5 - MEMORIES
+========================= */
+
+.photos {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    margin: 25px;
+
+}
+
+.photos img {
+
+    width: 150px;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    padding: 8px;
+
+    background: white;
+
+    box-shadow:
+        0 10px 25px #d5c1c7;
+
+    transition: 0.4s;
+
+}
+
+.photos img:hover {
+
+    transform:
+        scale(1.08)
+        rotate(0deg);
+
+}
+
+.photos img:nth-child(1) {
+    transform: rotate(-6deg);
+}
+
+.photos img:nth-child(2) {
+    transform: rotate(4deg);
+}
+
+.photos img:nth-child(3) {
+    transform: rotate(-3deg);
+}
+
+
+/* =========================
+   PAGE 6 - FUNNY PHOTO
+========================= */
+
+.funny-photo {
+
+    margin: 25px;
+
+    padding: 12px;
+
+    background: white;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 12px 30px #d5c1c7;
+
+    transform: rotate(-3deg);
+
+    transition: 0.4s;
+
+}
+
+.funny-photo:hover {
+
+    transform:
+        rotate(0deg)
+        scale(1.05);
+
+}
+
+.funny-photo img {
+
+    width: 260px;
+
+    max-width: 75vw;
+
+    height: 310px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+.funny-text {
+    font-size: 17px;
+}
+
+
+/* =========================
+   PAGE 7 - LETTER
+========================= */
+
+.envelope {
+
+    font-size: 90px;
+
+    margin: 20px;
+
+    cursor: pointer;
+
+    animation:
+        envelopeFloat 2s infinite alternate;
+
+}
+
+@keyframes envelopeFloat {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-8px);
+    }
+
+}
+
+.letter {
+
+    display: none;
+
+    max-width: 650px;
+
+    max-height: 55vh;
+
+    overflow-y: auto;
+
+    padding: 30px;
+
+    background: #fffdf7;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 10px 35px #d9c7cc;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================
+   PAGE 8 - QUESTION
+========================= */
+
+.question-box {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 35px #ddcbd0;
+
+}
+
+.option {
+
+    display: block;
+
+    width: 250px;
+
+    margin: 12px auto;
+
+}
+
+
+/* =========================
+   PAGE 9 - FINAL
+========================= */
+
+#screen9 {
+
+    background:
+        radial-gradient(
+            circle at center,
+            #3b2630,
+            #170e13
+        );
+
+    color: white;
+
+}
+
+#screen9 h1,
+#screen9 h2 {
+
+    color: #ffd76a;
+
+}
+
+#screen9 p {
+
+    color: #fff0f3;
+
+}
+
+.final-rakhi {
+
+    font-size: 100px;
+
+    animation:
+        heartbeat 1.5s infinite;
+
+}
+
+
+/* =========================
+   HEARTS
+========================= */
+
+.heart {
+
+    position: fixed;
+
+    bottom: -40px;
+
+    pointer-events: none;
+
+    animation:
+        floatHeart 5s linear forwards;
+
+}
+
+@keyframes floatHeart {
+
+    from {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 1;
+
+    }
+
+    to {
+
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px) {
+
+    h1 {
+        font-size: 31px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .photos img {
+
+        width: 105px;
+        height: 145px;
+
+    }
+
+    .real-rakhi {
+
+        width: 300px;
+
+    }
+
+    .real-rakhi img {
+
+        height: 240px;
+
+    }
+
+    .tied-rakhi-photo {
+
+        width: 300px;
+
+    }
+
+    .tied-rakhi-photo img {
+
+        height: 270px;
+
+    }
+
+    .funny-photo img {
+
+        width: 220px;
+
+        height: 270px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+     PAGE 1 - BOX
+================================================= -->
+
+<section class="screen active" id="screen1">
+
+    <p class="small">
+        FOR SOMEONE SPECIAL ❤️
+    </p>
+
+    <h1>
+        I Have A Little Surprise...
+    </h1>
+
+    <div class="box-area" id="gift">
+
+        <div class="glow"></div>
+
+        <div class="lid"></div>
+
+        <div class="box"></div>
+
+    </div>
+
+    <p>
+        Something special is waiting inside. 👀
+    </p>
+
+    <button onclick="openGift()">
+        Open The Box 📦
+    </button>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 2 - HAPPY RAKSHA BANDHAN
+================================================= -->
+
+<section class="screen" id="screen2">
+
+    <div class="reveal-heart">
+        ❤️
+    </div>
+
+    <p class="small">
+        THE SECRET IS OUT ✨
+    </p>
+
+    <h1>
+        Happy Raksha Bandhan!
+    </h1>
+
+    <p>
+        To my dear brother ❤️
+        <br>
+        No matter how much we fight or tease each other,
+        you'll always be someone very close to my heart.
+    </p>
+
+    <button onclick="next()">
+        See What's Inside ✨ →
+    </button>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 3 - YOUR REAL RAKHI
+================================================= -->
+
+<section class="screen" id="screen3">
+
+    <p class="small">
+        SOMETHING SPECIAL FOR YOU ✨
+    </p>
+
+    <h1>
+        Your Rakhi 🪢
+    </h1>
+
+    <!--
+        CHANGE rakhi.jpeg
+        TO YOUR IMAGE FILE NAME
+    -->
+
+    <div class="real-rakhi">
+
+        <img
+            src="rakhi.jpeg"
+            alt="My Real Rakhi"
+        >
+
+    </div>
+
+    <p>
+        One thread.
+        <br>
+        Countless memories.
+        <br>
+        One forever bond. ❤️
+    </p>
+
+    <button onclick="next()">
+        Tie The Rakhi 🤲 →
+    </button>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 4 - REAL TIED RAKHI
+================================================= -->
+
+<section class="screen" id="screen4">
+
+    <p class="small">
+        AND NOW... THE SPECIAL MOMENT ❤️
+    </p>
+
+    <h1>
+        Rakhi Tied! 🪢
+    </h1>
+
+    <!--
+        IF YOU HAVE A PHOTO OF THE RAKHI
+        TIED ON YOUR BROTHER'S HAND,
+        NAME IT tiedrakhi.jpeg
+    -->
+
+    <div class="tied-rakhi-photo">
+
+        <img
+            src="tied.jpeg"
+            alt="Rakhi Tied On Brother's Hand"
+        >
+
+    </div>
+
+    <p>
+        The Rakhi I chose for you,
+        <br>
+        now tied with love. ❤️
+    </p>
+
+    <button onclick="next()">
+        Our Memories 📸 →
+    </button>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 5 - MEMORIES
+================================================= -->
+
+<section class="screen" id="screen5">
+
+    <h1>
+        Our Memories 📸
+    </h1>
+
+    <p>
+        A few moments I'll always keep close to my heart. ❤️
+    </p>
+
+    <div class="photos">
+
+        <img
+            src="first.jpeg"
+            alt="Memory 1"
+        >
+
+        <img
+            src="second.jpeg"
+            alt="Memory 2"
+        >
+
+        <img
+            src="third.jpeg"
+            alt="Memory 3"
+        >
+
+    </div>
+
+    <button onclick="showFunny()">
+        One More Memory 😂 →
+    </button>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 6 - FUNNY PHOTO
+================================================= -->
+
+<section class="screen" id="screenFunny">
+
+    <p class="small">
+        OKAY... ONE FUNNY MEMORY 😂
+    </p>
+
+    <h1>
+        I Couldn't Leave This Out! 🤣
+    </h1>
+
+    <div class="funny-photo">
+
+        <img
+            src="comedy.jpeg"
+            alt="Funny Brother Photo"
+        >
+
+    </div>
+
+    <p class="funny-text">
+        Some memories are beautiful... ❤️
+        <br>
+        and some are just too funny to forget! 😂
+    </p>
+
+    <button onclick="goToLetter()">
+        Okay, Now Something Serious 💌 →
+    </button>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 7 - LETTER
+================================================= -->
+
+<section class="screen" id="screen6">
+
+    <p class="small">
+        FROM MY HEART ❤️
+    </p>
+
+    <h1>
+        Open This 💌
+    </h1>
+
+    <div
+        class="envelope"
+        onclick="openLetter()"
+    >
+        💌
+    </div>
+
+    <div class="letter" id="letter">
+
+        <p id="typing"></p>
+
+    </div>
+
+    <button
+        id="letterButton"
+        style="display:none"
+        onclick="next()"
+    >
+        One More Thing 🔐 →
+    </button>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 8 - QUESTION
+================================================= -->
+
+<section class="screen" id="screen7">
+
+    <h1>
+        One Little Question... 👀
+    </h1>
+
+    <div class="question-box">
+
+        <h2>
+            Who is your favourite sister? 😌
+        </h2>
+
+        <button
+            class="option"
+            onclick="wrong()"
+        >
+            Nobody 😂
+        </button>
+
+        <button
+            class="option"
+            onclick="correct()"
+        >
+            Obviously You ❤️
+        </button>
+
+        <button
+            class="option"
+            onclick="wrong()"
+        >
+            Someone Else 😭
+        </button>
+
+        <p id="answer"></p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 9 - FINAL
+================================================= -->
+
+<section class="screen" id="screen9">
+
+    <p class="small">
+        OUR BOND IS FOREVER ✨
+    </p>
+
+    <h1>
+        Happy Raksha Bandhan ❤️
+    </h1>
+
+    <div class="final-rakhi">
+        🪢
+    </div>
+
+    <h2>
+        You'll Always Be My Brother ❤️
+    </h2>
+
+    <p>
+        No matter how much we fight,
+        tease or annoy each other...
+        <br><br>
+
+        our bond will always be special. 🥹❤️
+    </p>
+
+    <button onclick="celebrate()">
+        Celebrate Our Bond 🎉
+    </button>
+
+</section>
+
+
+
+<script>
+
+
+/* =========================
+   PAGE CONTROL
+========================= */
+
+let current = 1;
+
+
+/* =========================
+   OPEN BOX
+========================= */
+
+function openGift() {
+
+    document
+        .getElementById("gift")
+        .classList.add("open");
+
+    setTimeout(function() {
+
+        next();
+
+    }, 1500);
+
+}
+
+
+/* =========================
+   NEXT PAGE
+========================= */
+
+function next() {
+
+    document
+        .getElementById("screen" + current)
+        .classList.remove("active");
+
+    current++;
+
+    document
+        .getElementById("screen" + current)
+        .classList.add("active");
+
+}
+
+
+/* =========================
+   FUNNY PHOTO
+========================= */
+
+function showFunny() {
+
+    document
+        .getElementById("screen5")
+        .classList.remove("active");
+
+    document
+        .getElementById("screenFunny")
+        .classList.add("active");
+
+}
+
+
+/* =========================
+   GO TO LETTER
+========================= */
+
+function goToLetter() {
+
+    document
+        .getElementById("screenFunny")
+        .classList.remove("active");
+
+    document
+        .getElementById("screen6")
+        .classList.add("active");
+
+}
+
+
+/* =========================
+   LETTER
+========================= */
+
+function openLetter() {
+
+    let letter =
+        document.getElementById("letter");
+
+    letter.style.display = "block";
+
+    let text =
+`Dear Brother ❤️
+
+Happy Raksha Bandhan!
+
+I may not say it every day,
+but you are really special to me.
+
+Thank you for all the little moments,
+the laughs, the talks,
+and even the silly fights.
+
+No matter how much we tease
+or annoy each other,
+you will always be someone
+very close to my heart.
+
+I'm really lucky to have you
+as my brother.
+
+Always! ❤️`;
+
+    let typing =
+        document.getElementById("typing");
+
+    typing.innerHTML = "";
+
+    let i = 0;
+
+    function type() {
+
+        if (i < text.length) {
+
+            typing.innerHTML +=
+                text.charAt(i);
+
+            i++;
+
+            setTimeout(type, 25);
+
+        }
+
+        else {
+
+            document
+                .getElementById("letterButton")
+                .style.display = "inline-block";
+
+        }
+
+    }
+
+    type();
+
+}
+
+
+/* =========================
+   QUESTION
+========================= */
+
+function wrong() {
+
+    document
+        .getElementById("answer")
+        .innerHTML =
+        "Wrong answer! 😂 Try again ❤️";
+
+}
+
+
+function correct() {
+
+    document
+        .getElementById("answer")
+        .innerHTML =
+        "Correct! 😌❤️ You know me well!";
+
+    setTimeout(function() {
+
+        document
+            .getElementById("screen7")
+            .classList.remove("active");
+
+        document
+            .getElementById("screen9")
+            .classList.add("active");
+
+        current = 9;
+
+    }, 1200);
+
+}
+
+
+/* =========================
+   FINAL CELEBRATION
+========================= */
+
+function celebrate() {
+
+    for(let i = 0; i < 120; i++) {
+
+        let heart =
+            document.createElement("div");
+
+        heart.className = "heart";
+
+        heart.innerHTML =
+            Math.random() > 0.5
+            ? "❤️"
+            : "✨";
+
+        heart.style.left =
+            Math.random() * 100 + "vw";
+
+        heart.style.fontSize =
+            (15 + Math.random() * 30) + "px";
+
+        heart.style.animationDuration =
+            (3 + Math.random() * 4) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(function() {
+
+            heart.remove();
+
+        }, 7000);
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
